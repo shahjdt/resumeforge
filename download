@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+build/
+
+# runtime state: database, generated secret, mail outbox, uploads
+data/
+*.db
+*.db-wal
+*.db-shm
+
+.env
+.env.local
+.env*.local
+
+.DS_Store
+*.log
+npm-debug.log*
+.vercel
+next-env.d.ts
